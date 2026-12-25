@@ -55,4 +55,4 @@ More in [docs/FAQ.md](docs/FAQ.md) and on the [website](https://zyvorai.github.i
 
 **Free, with no order** ([Outreach Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. This applies where other text here says a paid order is needed.
 
-Zyvor Outreach is licensed under the [Zyvor Production Licence v2.0](LICENSE). The app has a built-in 30-day trial from first launch; production and any other use needs a paid Order. This repository holds the docs, website and downloads. The source code is private. See [docs/LICENSING.md](docs/LICENSING.md).
+Zyvor Outreach is licensed under the [Zyvor Production Licence v2.0](LICENSE). The app has a built-in 30-day trial from first launch; use beyond the free grants of the [Free Use Addendum](FREE-USE-ADDENDUM.md) needs a paid Order. This repository holds the docs, website and downloads. The source code is private. See [docs/LICENSING.md](docs/LICENSING.md).
