@@ -9,6 +9,8 @@
 
 </div>
 
+**A few good emails, each one read by you before it leaves.**
+
 A native Mac console for a handful of well-researched emails a day. You read every message before it goes, and nothing sends by surprise.
 
 ## Quickstart
@@ -22,13 +24,47 @@ You need macOS 26 or later.
 
 One person or a very small team sending a few carefully researched emails a day to published business addresses. It is deliberately not a bulk mailer.
 
-| Feature | What it does |
-|---|---|
-| **You read every email first** | The queue shows the full rendered message, footer included. |
-| **Sending is deliberate** | A batch goes out only after you type the count to confirm. |
-| **It stops itself** | A bounce guard and a pause switch halt sending before a problem grows. |
-| **Compliance is built in** | Lawful-basis records, a suppression list, region-appropriate footers and an erasure tool. |
-| **Domain health at a glance** | SPF, DKIM, DMARC and blocklist checks for your sending domain. |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**You read every email first**
+
+The queue shows the full rendered message, footer included.
+
+</td>
+<td width="33%" valign="top">
+
+**Sending is deliberate**
+
+A batch goes out only after you type the count to confirm.
+
+</td>
+<td width="33%" valign="top">
+
+**It stops itself**
+
+A bounce guard and a pause switch halt sending before a problem grows.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Compliance is built in**
+
+Lawful-basis records, a suppression list, region-appropriate footers and an erasure tool.
+
+</td>
+<td width="33%" valign="top">
+
+**Domain health at a glance**
+
+SPF, DKIM, DMARC and blocklist checks for your sending domain.
+
+</td>
+</tr>
+</table>
 
 More in [docs/FAQ.md](docs/FAQ.md) and on the [website](https://zyvorai.github.io/outreach/).
 
