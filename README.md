@@ -32,14 +32,6 @@ One person or a very small team sending a few carefully researched emails a day 
 
 More in [docs/FAQ.md](docs/FAQ.md) and on the [website](https://zyvorai.github.io/outreach/).
 
-## Trial and licence
-
-| | |
-| --- | --- |
-| **30-day trial** | Starts on first launch. No key needed during the trial. |
-| **After the trial** | A licence key, entered under **Outreach > Licence…**. Buy at [zyvor.dev/buy](https://zyvor.dev/buy) or **sales@zyvor.dev** |
-| **Price** | INR 14,999 per Mac per year incl. 18% GST in India (about US$151 excl. tax outside India). Team price: INR 11,999 per Mac per year (about US$121 excl. tax), minimum INR 35,997 (about US$363), by invoice. Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking; international cards work (charged in rupees). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo. Custom pricing: contact sales@zyvor.dev. Buy: [zyvor.dev/buy](https://zyvor.dev/buy). |
-
 ## Documentation
 
 | Topic | Pages |
@@ -48,8 +40,14 @@ More in [docs/FAQ.md](docs/FAQ.md) and on the [website](https://zyvorai.github.i
 | Terms and privacy | [Licensing](docs/LICENSING.md) · [Privacy](docs/PRIVACY.md) |
 | Project | [Changelog](CHANGELOG.md) · [Security](SECURITY.md) |
 
-## License
+## Licence
 
-**Free, with no order** ([Outreach Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. This applies where other text here says a paid order is needed.
+**Free** on up to 3 nodes for your own use, production included.\
+**Free to evaluate** for 60 days on any number of nodes (not for production).\
+**Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-Zyvor Outreach is licensed under the [Zyvor Production Licence v2.0](LICENSE). The app has a built-in 30-day trial from first launch; use beyond the free grants of the [Free Use Addendum](FREE-USE-ADDENDUM.md) needs a paid Order. This repository holds the docs, website and downloads. The source code is private. See [docs/LICENSING.md](docs/LICENSING.md).
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+[Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
+Earlier releases keep the licence they shipped with.
+
+The app has a built-in 30-day trial from first launch; no key is needed during the trial.
